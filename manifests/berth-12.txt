@@ -1,0 +1,3 @@
+Berth 12 manifest (sample)
+HLCU1234567  Rotterdam   14 pallets
+HLCU7654321  Singapore    9 pallets

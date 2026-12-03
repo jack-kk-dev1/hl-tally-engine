@@ -1,0 +1,5 @@
+# Produced by `go generate ./...` - never committed
+zz_generated_*.go
+*.test
+*.out
+tally
